@@ -1,6 +1,6 @@
 *** Settings ***
 # This browser.robot setups Robot tests with Playwright via robotframework-browser.
-# This browser.robot cannot be used with selenium.robot, saucelabs.robot or keywords.robot.
+# This browser.robot cannot be used with selenium.robot or keywords.robot.
 # Requires initialization::
 #
 # $ bin/rfbrowser init
