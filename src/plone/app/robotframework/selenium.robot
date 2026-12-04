@@ -42,12 +42,11 @@ Wait until location is
     ...    Location should be    ${expected_url}
 
 Plone Test Setup
-    Open SauceLabs test browser
+    Open test browser
     Run keyword and ignore error    Set window size    4096    4096
 
 Plone Test Teardown
     Run Keyword If Test Failed    ${SELENIUM_RUN_ON_FAILURE}
-    Report test status
     Close all browsers
 
 Capture page screenshot and log source
