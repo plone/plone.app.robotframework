@@ -8,6 +8,22 @@ Changelog
 
 .. towncrier release notes start
 
+4.0.0 (2026-12-14)
+------------------
+
+Breaking changes:
+
+
+- Remove saucelabs integration @gforcada (#144)
+
+
+Internal:
+
+
+- Update configuration files.
+  [plone devs]
+
+
 3.0.1 (2026-11-17)
 ------------------
 
